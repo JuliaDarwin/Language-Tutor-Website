@@ -22,9 +22,15 @@ export default function Nav() {
               <ThemeToggle />
               <Link
                 href="/"
-                className="font-semibold text-lg text-white tracking-tight hover:text-[var(--indigo-light)] transition-colors"
+                className="flex items-center hover:opacity-90 transition-opacity font-semibold text-lg text-white tracking-tight hover:text-[var(--indigo-light)] transition-colors"
               >
-                Júlia Language Tutoring
+                <img
+                 src="/logo.png"
+                 alt="Sounds of Catalan logo"
+                 className="h-10 sm:h-12 w-auto object-contain"
+               />
+
+                Sounds of Catalan
               </Link>
             </div>
             <ul className="flex flex-row items-center justify-center gap-6 text-sm font-medium">

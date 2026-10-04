@@ -80,7 +80,7 @@ const faqs = [
   {
     question: 'What languages do you teach?',
     answer:
-      'I teach Spanish and Catalan, with lessons adapted to your level, goals and interests.'
+      'I teach Catalan, with lessons adapted to your level, goals and interests. I can also teach Spanish.'
   },
   {
     question: 'Do you teach complete beginners?',
@@ -93,7 +93,7 @@ const faqs = [
       'Yes. Conversation is an important part of my lessons, but we also work on grammar, vocabulary and pronunciation when needed.'
   },
   {
-    question: 'Can I learn Spanish for travel?',
+    question: 'Can I learn Catalan for travel?',
     answer:
       'Absolutely. We can focus on practical vocabulary, everyday situations and the expressions you are most likely to use while travelling.'
   },
@@ -103,9 +103,9 @@ const faqs = [
       'Yes. Lessons can be tailored to the requirements of your exam, including grammar, vocabulary, writing, speaking and exam strategies.'
   },
   {
-    question: 'Do you offer Catalan lessons for Spanish speakers?',
+    question: 'Do you offer Spanish lessons as well?',
     answer:
-      'Yes. If you already speak Spanish, we can use similarities between the two languages to help you learn Catalan more efficiently.'
+      'Yes. If you want Spanish lessons you can specify it in the contact form, in the "contact" section.'
   },
   {
     question: 'How are lessons adapted to my level?',
